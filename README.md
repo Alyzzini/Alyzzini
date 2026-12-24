@@ -1,37 +1,25 @@
-# Ameer AZ
+# Ameer Alzween
 
-**Computer science student · Java, Python & Luau**
+**Computer Science student at Houston Community College · Java · Data Structures · PC Hardware**
 
-I'm looking for **computer science internships and entry-level software roles**. My work here covers desktop applications, data structures, computer vision, and client/server game systems.
+Associate of Science in Computer Science, expected Spring 2027. Interested in internships and entry-level roles in software development, quality assurance, and IT. I enjoy learning how software works, building desktop applications, and troubleshooting computer hardware.
 
-**[Start with my CS portfolio](https://github.com/Alyzzini/computer-science-projects)** · **[Explore the code guide](https://github.com/Alyzzini/computer-science-projects/blob/main/docs/CODE_GUIDE.md)**
+**[Explore the Java portfolio](https://github.com/Alyzzini/computer-science-projects)** · **[Read the code guide](https://github.com/Alyzzini/computer-science-projects/blob/main/docs/CODE_GUIDE.md)**
 
 ## Selected projects
 
-### [Computer Science Projects](https://github.com/Alyzzini/computer-science-projects)
-**Java · Swing · Collections · MARIE assembly**
-
-A collection of maintained coursework, with additional reference exercises identified separately. Start with the **Phone Directory**, **Restaurant Order Calculator**, and **Java Data Structures** examples for object modeling, collection operations, input validation, and desktop interfaces.
-
-Includes actual screenshots, setup instructions, source walkthroughs, and runnable console checks.
-
-### [Fishing Helper](https://github.com/Alyzzini/fishing-helper)
-**Python · Tkinter · NumPy · Pillow · Windows API**
-
-A desktop computer-vision project for a fishing minigame. It tracks a moving target, reads percentage text locally, and coordinates mouse and keyboard input. The source separates capture, tracking, text recognition, and input handling, with regression tests and documented limits.
-
-### [Skyfall Rush](https://github.com/Alyzzini/skyfall-rush)
-**Luau · Roblox Studio · Rojo**
-
-An obstacle-course game prototype with server-controlled race timing, checkpoints, cosmetics, and persistence code. The repository includes a Studio download, an architecture overview, and the remaining gameplay and live-data validation work.
-
-## A few places to start reading
-
-| Area | Code example |
+| Project | Focus |
 | --- | --- |
-| Objects, search, and sorting | [Java phone directory](https://github.com/Alyzzini/computer-science-projects/blob/main/java/applications/phone-directory/src/PhoneDirectory.java) |
-| Event-driven interfaces | [Swing order calculator](https://github.com/Alyzzini/computer-science-projects/blob/main/java/applications/fast-food-order-calculator/src/FastFoodRestaurant.java) |
-| Stacks, queues, sets, and maps | [Java data-structure examples](https://github.com/Alyzzini/computer-science-projects/tree/main/java/algorithms) |
-| Computer vision and control | [Python tracking controller](https://github.com/Alyzzini/fishing-helper/blob/main/control.py) |
+| **[Computer Science Projects](https://github.com/Alyzzini/computer-science-projects)** | Maintained Java coursework: object-oriented programming, Swing interfaces, collection operations, and file parsing. Includes screenshots and runnable examples. |
+| **[Skyfall Rush](https://github.com/Alyzzini/skyfall-rush)** | Luau/Roblox Studio platformer prototype: server-controlled race timing, checkpoints, progression, and persistence code. Includes a Studio download and documented testing limits. |
+| **[Fishing Helper](https://github.com/Alyzzini/fishing-helper)** | Python desktop computer-vision experiment with target tracking, text recognition, and input scheduling. Includes synthetic-image and timing tests. |
+| **[Browser Calculator](https://github.com/Alyzzini/Getting-Started)** | Early Python/FastAPI web exercise with expression parsing and local browser history. |
 
-For an earlier web exercise, see the [FastAPI browser calculator](https://github.com/Alyzzini/Getting-Started).
+## Start with the Java coursework
+
+- [Phone Directory](https://github.com/Alyzzini/computer-science-projects/tree/main/java/applications/phone-directory) — object modeling, contact search, sorting, and input validation.
+- [Restaurant Order Calculator](https://github.com/Alyzzini/computer-science-projects/tree/main/java/applications/fast-food-order-calculator) — event-driven Swing interface, price calculations, and payment input.
+- [Java Data Structures](https://github.com/Alyzzini/computer-science-projects/tree/main/java/algorithms) — stacks, queues, sets, maps, and text-file processing.
+- [Student Information Browser](https://github.com/Alyzzini/computer-science-projects/tree/main/java/applications/student-information-browser) — read-only sample-record navigation with separated interface and data classes.
+
+The project READMEs explain scope, setup, examples, and validation limits. These repositories are learning projects and prototypes, not production services.
